@@ -1,11 +1,14 @@
 ---
 import "../styles/theme.css";
-const { title, current = "" } = Astro.props;
+const { title, current = "", legacyStyles = false } = Astro.props;
 const links = [
   ["/", "Home"],
   ["/market-intelligence", "Research"],
   ["/current-prices", "Prices"],
-  ["/dse-wrap/2026-12-21", "Latest wrap"],
+  ["/investor-education", "Education"],
+  ["/bond-calculator", "Bonds"],
+  ["/about", "About"],
+  ["/contact", "Contact"],
 ];
 ---
 <!DOCTYPE html>
@@ -17,6 +20,7 @@ const links = [
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    {Astro.props.legacyStyles && <link rel="stylesheet" href="/style.css" />}
   </head>
   <body>
     <div class="demo-banner">LOCAL DEMO ONLY · NOT PUBLISHED · NEW LOOK, SAME BRAND COLOURS</div>
@@ -42,8 +46,12 @@ const links = [
         <div class="footer-links">
           <a href="/">Home</a>
           <a href="/market-intelligence">Research</a>
-          <a href="/current-prices">Current prices</a>
-          <a href="/dse-wrap/2026-12-21">Daily wrap</a>
+          <a href="/market-intelligence-archive">Archive</a>
+          <a href="/investor-education">Education</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/privacy-policy">Privacy</a>
+          <a href="/terms-of-service">Terms</a>
         </div>
       </div>
     </footer>

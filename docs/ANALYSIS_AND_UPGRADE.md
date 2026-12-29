@@ -115,8 +115,10 @@ Astro is the best fit for this site.
 Folder: `astro-demo/`
 
 - New layout, same navy / cream / gold / gain / loss colours, same Cormorant Garamond + Inter pairing.
-- Home page, current prices, market intelligence, and the 21 December 2026 wrap.
-- One content file, `astro-demo/src/data/session.json`, feeds every demo page. Homepage DSEI, prices DSEI, and wrap DSEI are the same 4,451.62.
+- The homepage, current prices, and market intelligence are rebuilt templates fed by `src/data/session.json`.
+- Every other public page was converted by `scripts/migrate_public_pages.py` into `astro-demo/src/data/pages/*.json` and rendered through the new shell.
+- Coverage: 182 public pages migrated. 23 non-public files were skipped and listed in `docs/demo/PAGE_COVERAGE.md`.
+- Internal link check: 182/182 routes present. One broken link remains, `/education/building-your-portfolio`, and that URL is already missing on the current site.
 - A gold banner marks the build as a local demo.
 
 This branch also keeps a Python consistency pipeline (`pipeline/`, `generate_daily_update.py`) that can repair the current HTML. The owner’s platform request is the Astro demo.
@@ -141,8 +143,9 @@ Open:
 
 - Current: http://127.0.0.1:8770/index.html
 - Demo: http://127.0.0.1:4321/
-- Demo wrap: http://127.0.0.1:4321/dse-wrap/2026-12-21
+- Demo wrap: http://127.0.0.1:4321/dse-wrap-2026-12-21
 - Demo prices: http://127.0.0.1:4321/current-prices
+- Coverage list: `docs/demo/PAGE_COVERAGE.md`
 
 Static build check, still local:
 
@@ -186,7 +189,8 @@ Nothing below should be done on the live `main` branch until the owner approves.
 ## Risks and follow-ups
 
 - This branch must not be merged or deployed without an explicit owner decision. GitHub Pages publishes `main`.
-- The Astro demo is a slice, not the full 200-page site.
+- The Astro demo now covers the public pages, but migrated inner content still uses the original page CSS inside the new shell. A later pass can restyle those interiors more tightly.
+- `dashboard.html` was not migrated as a public page because it is a mock portal with fake client data. `monitoring.html` was not migrated because `.htaccess` restricts it.
 - Wrap editorial text in the demo is shortened from the published wrap. A full migration should keep the long-form wrap body.
 - `astro-demo/package-lock.json` should be committed with the demo. `npm audit` reported dependency advisories in the Astro toolchain; review those before any production install.
 - Public mock portal, stale prices board, and missing wraps after 21 December remain live until `main` is changed.

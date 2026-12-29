@@ -163,6 +163,21 @@ th { background: var(--board); color: var(--navy); font-size: 0.75rem; letter-sp
   font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; padding: 0.45rem 0.8rem;
 }
 
+.migrated-content { color: var(--text); }
+.migrated-content h1, .migrated-content h2, .migrated-content h3 { font-family: var(--serif); color: var(--navy) !important; }
+.migrated-content .ab-hero, .migrated-content .ab-hero p { color: var(--navy); }
+.migrated-content .ab-hero h1,
+.migrated-content .ab-hero h2,
+.migrated-content .term-head h1,
+.migrated-content .term-head h2 {
+  color: #0A1628 !important;
+}
+.migrated-content a { color: var(--gold-ink); }
+.migrated-content table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+.migrated-content th, .migrated-content td { border-bottom: 1px solid rgba(10,22,40,0.08); padding: 0.65rem 0.7rem; text-align: left; }
+.migrated-content img { max-width: 100%; height: auto; }
+.migrated-content .navbar, .migrated-content footer.footer { display: none; }
+
 @media (max-width: 900px) {
   .hero, .desk, .wrap-feature, .principles, .quote-grid { grid-template-columns: 1fr; }
   .hero-copy { padding: 2.4rem 1.2rem; }

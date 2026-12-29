@@ -1,0 +1,1397 @@
+{
+  "migrated_count": 182,
+  "skipped_count": 23,
+  "migrated": [
+    {
+      "source": "about.html",
+      "slug": "about",
+      "route": "/about",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-1-1.html",
+      "slug": "article-1-1",
+      "route": "/article-1-1",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-1-2.html",
+      "slug": "article-1-2",
+      "route": "/article-1-2",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-1-3.html",
+      "slug": "article-1-3",
+      "route": "/article-1-3",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-1-4.html",
+      "slug": "article-1-4",
+      "route": "/article-1-4",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-1-5.html",
+      "slug": "article-1-5",
+      "route": "/article-1-5",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-1-6.html",
+      "slug": "article-1-6",
+      "route": "/article-1-6",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-1-7.html",
+      "slug": "article-1-7",
+      "route": "/article-1-7",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-2-1.html",
+      "slug": "article-2-1",
+      "route": "/article-2-1",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-2-2.html",
+      "slug": "article-2-2",
+      "route": "/article-2-2",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-2-3.html",
+      "slug": "article-2-3",
+      "route": "/article-2-3",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-2-4.html",
+      "slug": "article-2-4",
+      "route": "/article-2-4",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-2-5.html",
+      "slug": "article-2-5",
+      "route": "/article-2-5",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-2-6.html",
+      "slug": "article-2-6",
+      "route": "/article-2-6",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-3-1.html",
+      "slug": "article-3-1",
+      "route": "/article-3-1",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-3-2.html",
+      "slug": "article-3-2",
+      "route": "/article-3-2",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-3-3.html",
+      "slug": "article-3-3",
+      "route": "/article-3-3",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-3-4.html",
+      "slug": "article-3-4",
+      "route": "/article-3-4",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-3-5.html",
+      "slug": "article-3-5",
+      "route": "/article-3-5",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-3-6.html",
+      "slug": "article-3-6",
+      "route": "/article-3-6",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-4-1.html",
+      "slug": "article-4-1",
+      "route": "/article-4-1",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-4-2.html",
+      "slug": "article-4-2",
+      "route": "/article-4-2",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-4-3.html",
+      "slug": "article-4-3",
+      "route": "/article-4-3",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-4-4.html",
+      "slug": "article-4-4",
+      "route": "/article-4-4",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-4-5.html",
+      "slug": "article-4-5",
+      "route": "/article-4-5",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-4-6.html",
+      "slug": "article-4-6",
+      "route": "/article-4-6",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-4-7.html",
+      "slug": "article-4-7",
+      "route": "/article-4-7",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-5-1.html",
+      "slug": "article-5-1",
+      "route": "/article-5-1",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-5-2.html",
+      "slug": "article-5-2",
+      "route": "/article-5-2",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-5-3.html",
+      "slug": "article-5-3",
+      "route": "/article-5-3",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-5-4.html",
+      "slug": "article-5-4",
+      "route": "/article-5-4",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-5-5.html",
+      "slug": "article-5-5",
+      "route": "/article-5-5",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-5-6.html",
+      "slug": "article-5-6",
+      "route": "/article-5-6",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-6-1.html",
+      "slug": "article-6-1",
+      "route": "/article-6-1",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-6-2.html",
+      "slug": "article-6-2",
+      "route": "/article-6-2",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-6-3.html",
+      "slug": "article-6-3",
+      "route": "/article-6-3",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-6-4.html",
+      "slug": "article-6-4",
+      "route": "/article-6-4",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-6-5.html",
+      "slug": "article-6-5",
+      "route": "/article-6-5",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-7-1.html",
+      "slug": "article-7-1",
+      "route": "/article-7-1",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-7-2.html",
+      "slug": "article-7-2",
+      "route": "/article-7-2",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-7-3.html",
+      "slug": "article-7-3",
+      "route": "/article-7-3",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-7-4.html",
+      "slug": "article-7-4",
+      "route": "/article-7-4",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "article-7-5.html",
+      "slug": "article-7-5",
+      "route": "/article-7-5",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "bond-calculator.html",
+      "slug": "bond-calculator",
+      "route": "/bond-calculator",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "complaints-procedure.html",
+      "slug": "complaints-procedure",
+      "route": "/complaints-procedure",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "compound-wealth.html",
+      "slug": "compound-wealth",
+      "route": "/compound-wealth",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "contact.html",
+      "slug": "contact",
+      "route": "/contact",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "cookie-policy.html",
+      "slug": "cookie-policy",
+      "route": "/cookie-policy",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "cookies.html",
+      "slug": "cookies",
+      "route": "/cookies",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "current-prices.html",
+      "slug": "current-prices",
+      "route": "/current-prices",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-06-28.html",
+      "slug": "dse-wrap-2026-06-28",
+      "route": "/dse-wrap-2026-06-28",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-06-29.html",
+      "slug": "dse-wrap-2026-06-29",
+      "route": "/dse-wrap-2026-06-29",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-01.html",
+      "slug": "dse-wrap-2026-07-01",
+      "route": "/dse-wrap-2026-07-01",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-02.html",
+      "slug": "dse-wrap-2026-07-02",
+      "route": "/dse-wrap-2026-07-02",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-03.html",
+      "slug": "dse-wrap-2026-07-03",
+      "route": "/dse-wrap-2026-07-03",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-06.html",
+      "slug": "dse-wrap-2026-07-06",
+      "route": "/dse-wrap-2026-07-06",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-08.html",
+      "slug": "dse-wrap-2026-07-08",
+      "route": "/dse-wrap-2026-07-08",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-09.html",
+      "slug": "dse-wrap-2026-07-09",
+      "route": "/dse-wrap-2026-07-09",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-10.html",
+      "slug": "dse-wrap-2026-07-10",
+      "route": "/dse-wrap-2026-07-10",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-13.html",
+      "slug": "dse-wrap-2026-07-13",
+      "route": "/dse-wrap-2026-07-13",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-14.html",
+      "slug": "dse-wrap-2026-07-14",
+      "route": "/dse-wrap-2026-07-14",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-15.html",
+      "slug": "dse-wrap-2026-07-15",
+      "route": "/dse-wrap-2026-07-15",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-16.html",
+      "slug": "dse-wrap-2026-07-16",
+      "route": "/dse-wrap-2026-07-16",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-17.html",
+      "slug": "dse-wrap-2026-07-17",
+      "route": "/dse-wrap-2026-07-17",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-20.html",
+      "slug": "dse-wrap-2026-07-20",
+      "route": "/dse-wrap-2026-07-20",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-21.html",
+      "slug": "dse-wrap-2026-07-21",
+      "route": "/dse-wrap-2026-07-21",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-22.html",
+      "slug": "dse-wrap-2026-07-22",
+      "route": "/dse-wrap-2026-07-22",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-23.html",
+      "slug": "dse-wrap-2026-07-23",
+      "route": "/dse-wrap-2026-07-23",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-24.html",
+      "slug": "dse-wrap-2026-07-24",
+      "route": "/dse-wrap-2026-07-24",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-27.html",
+      "slug": "dse-wrap-2026-07-27",
+      "route": "/dse-wrap-2026-07-27",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-28.html",
+      "slug": "dse-wrap-2026-07-28",
+      "route": "/dse-wrap-2026-07-28",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-29.html",
+      "slug": "dse-wrap-2026-07-29",
+      "route": "/dse-wrap-2026-07-29",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-30.html",
+      "slug": "dse-wrap-2026-07-30",
+      "route": "/dse-wrap-2026-07-30",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-07-31.html",
+      "slug": "dse-wrap-2026-07-31",
+      "route": "/dse-wrap-2026-07-31",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-03.html",
+      "slug": "dse-wrap-2026-08-03",
+      "route": "/dse-wrap-2026-08-03",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-04.html",
+      "slug": "dse-wrap-2026-08-04",
+      "route": "/dse-wrap-2026-08-04",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-05.html",
+      "slug": "dse-wrap-2026-08-05",
+      "route": "/dse-wrap-2026-08-05",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-06.html",
+      "slug": "dse-wrap-2026-08-06",
+      "route": "/dse-wrap-2026-08-06",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-07.html",
+      "slug": "dse-wrap-2026-08-07",
+      "route": "/dse-wrap-2026-08-07",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-10.html",
+      "slug": "dse-wrap-2026-08-10",
+      "route": "/dse-wrap-2026-08-10",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-11.html",
+      "slug": "dse-wrap-2026-08-11",
+      "route": "/dse-wrap-2026-08-11",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-12.html",
+      "slug": "dse-wrap-2026-08-12",
+      "route": "/dse-wrap-2026-08-12",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-13.html",
+      "slug": "dse-wrap-2026-08-13",
+      "route": "/dse-wrap-2026-08-13",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-14.html",
+      "slug": "dse-wrap-2026-08-14",
+      "route": "/dse-wrap-2026-08-14",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-17.html",
+      "slug": "dse-wrap-2026-08-17",
+      "route": "/dse-wrap-2026-08-17",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-18.html",
+      "slug": "dse-wrap-2026-08-18",
+      "route": "/dse-wrap-2026-08-18",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-19.html",
+      "slug": "dse-wrap-2026-08-19",
+      "route": "/dse-wrap-2026-08-19",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-20.html",
+      "slug": "dse-wrap-2026-08-20",
+      "route": "/dse-wrap-2026-08-20",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-21.html",
+      "slug": "dse-wrap-2026-08-21",
+      "route": "/dse-wrap-2026-08-21",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-24.html",
+      "slug": "dse-wrap-2026-08-24",
+      "route": "/dse-wrap-2026-08-24",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-26.html",
+      "slug": "dse-wrap-2026-08-26",
+      "route": "/dse-wrap-2026-08-26",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-27.html",
+      "slug": "dse-wrap-2026-08-27",
+      "route": "/dse-wrap-2026-08-27",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-28.html",
+      "slug": "dse-wrap-2026-08-28",
+      "route": "/dse-wrap-2026-08-28",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-08-31.html",
+      "slug": "dse-wrap-2026-08-31",
+      "route": "/dse-wrap-2026-08-31",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-01.html",
+      "slug": "dse-wrap-2026-09-01",
+      "route": "/dse-wrap-2026-09-01",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-02.html",
+      "slug": "dse-wrap-2026-09-02",
+      "route": "/dse-wrap-2026-09-02",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-03.html",
+      "slug": "dse-wrap-2026-09-03",
+      "route": "/dse-wrap-2026-09-03",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-04.html",
+      "slug": "dse-wrap-2026-09-04",
+      "route": "/dse-wrap-2026-09-04",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-07.html",
+      "slug": "dse-wrap-2026-09-07",
+      "route": "/dse-wrap-2026-09-07",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-08.html",
+      "slug": "dse-wrap-2026-09-08",
+      "route": "/dse-wrap-2026-09-08",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-09.html",
+      "slug": "dse-wrap-2026-09-09",
+      "route": "/dse-wrap-2026-09-09",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-10.html",
+      "slug": "dse-wrap-2026-09-10",
+      "route": "/dse-wrap-2026-09-10",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-11.html",
+      "slug": "dse-wrap-2026-09-11",
+      "route": "/dse-wrap-2026-09-11",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-14.html",
+      "slug": "dse-wrap-2026-09-14",
+      "route": "/dse-wrap-2026-09-14",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-15.html",
+      "slug": "dse-wrap-2026-09-15",
+      "route": "/dse-wrap-2026-09-15",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-16.html",
+      "slug": "dse-wrap-2026-09-16",
+      "route": "/dse-wrap-2026-09-16",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-17.html",
+      "slug": "dse-wrap-2026-09-17",
+      "route": "/dse-wrap-2026-09-17",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-18.html",
+      "slug": "dse-wrap-2026-09-18",
+      "route": "/dse-wrap-2026-09-18",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-21.html",
+      "slug": "dse-wrap-2026-09-21",
+      "route": "/dse-wrap-2026-09-21",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-22.html",
+      "slug": "dse-wrap-2026-09-22",
+      "route": "/dse-wrap-2026-09-22",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-23.html",
+      "slug": "dse-wrap-2026-09-23",
+      "route": "/dse-wrap-2026-09-23",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-24.html",
+      "slug": "dse-wrap-2026-09-24",
+      "route": "/dse-wrap-2026-09-24",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-25.html",
+      "slug": "dse-wrap-2026-09-25",
+      "route": "/dse-wrap-2026-09-25",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-28.html",
+      "slug": "dse-wrap-2026-09-28",
+      "route": "/dse-wrap-2026-09-28",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-29.html",
+      "slug": "dse-wrap-2026-09-29",
+      "route": "/dse-wrap-2026-09-29",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-09-30.html",
+      "slug": "dse-wrap-2026-09-30",
+      "route": "/dse-wrap-2026-09-30",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-01.html",
+      "slug": "dse-wrap-2026-10-01",
+      "route": "/dse-wrap-2026-10-01",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-02.html",
+      "slug": "dse-wrap-2026-10-02",
+      "route": "/dse-wrap-2026-10-02",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-05.html",
+      "slug": "dse-wrap-2026-10-05",
+      "route": "/dse-wrap-2026-10-05",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-06.html",
+      "slug": "dse-wrap-2026-10-06",
+      "route": "/dse-wrap-2026-10-06",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-07.html",
+      "slug": "dse-wrap-2026-10-07",
+      "route": "/dse-wrap-2026-10-07",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-08.html",
+      "slug": "dse-wrap-2026-10-08",
+      "route": "/dse-wrap-2026-10-08",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-09.html",
+      "slug": "dse-wrap-2026-10-09",
+      "route": "/dse-wrap-2026-10-09",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-12.html",
+      "slug": "dse-wrap-2026-10-12",
+      "route": "/dse-wrap-2026-10-12",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-13.html",
+      "slug": "dse-wrap-2026-10-13",
+      "route": "/dse-wrap-2026-10-13",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-16.html",
+      "slug": "dse-wrap-2026-10-16",
+      "route": "/dse-wrap-2026-10-16",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-19.html",
+      "slug": "dse-wrap-2026-10-19",
+      "route": "/dse-wrap-2026-10-19",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-20.html",
+      "slug": "dse-wrap-2026-10-20",
+      "route": "/dse-wrap-2026-10-20",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-21.html",
+      "slug": "dse-wrap-2026-10-21",
+      "route": "/dse-wrap-2026-10-21",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-22.html",
+      "slug": "dse-wrap-2026-10-22",
+      "route": "/dse-wrap-2026-10-22",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-23.html",
+      "slug": "dse-wrap-2026-10-23",
+      "route": "/dse-wrap-2026-10-23",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-26.html",
+      "slug": "dse-wrap-2026-10-26",
+      "route": "/dse-wrap-2026-10-26",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-27.html",
+      "slug": "dse-wrap-2026-10-27",
+      "route": "/dse-wrap-2026-10-27",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-28.html",
+      "slug": "dse-wrap-2026-10-28",
+      "route": "/dse-wrap-2026-10-28",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-29.html",
+      "slug": "dse-wrap-2026-10-29",
+      "route": "/dse-wrap-2026-10-29",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-10-30.html",
+      "slug": "dse-wrap-2026-10-30",
+      "route": "/dse-wrap-2026-10-30",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-02.html",
+      "slug": "dse-wrap-2026-11-02",
+      "route": "/dse-wrap-2026-11-02",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-03.html",
+      "slug": "dse-wrap-2026-11-03",
+      "route": "/dse-wrap-2026-11-03",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-04.html",
+      "slug": "dse-wrap-2026-11-04",
+      "route": "/dse-wrap-2026-11-04",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-05.html",
+      "slug": "dse-wrap-2026-11-05",
+      "route": "/dse-wrap-2026-11-05",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-06.html",
+      "slug": "dse-wrap-2026-11-06",
+      "route": "/dse-wrap-2026-11-06",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-09.html",
+      "slug": "dse-wrap-2026-11-09",
+      "route": "/dse-wrap-2026-11-09",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-10.html",
+      "slug": "dse-wrap-2026-11-10",
+      "route": "/dse-wrap-2026-11-10",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-11.html",
+      "slug": "dse-wrap-2026-11-11",
+      "route": "/dse-wrap-2026-11-11",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-12.html",
+      "slug": "dse-wrap-2026-11-12",
+      "route": "/dse-wrap-2026-11-12",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-13.html",
+      "slug": "dse-wrap-2026-11-13",
+      "route": "/dse-wrap-2026-11-13",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-16.html",
+      "slug": "dse-wrap-2026-11-16",
+      "route": "/dse-wrap-2026-11-16",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-17.html",
+      "slug": "dse-wrap-2026-11-17",
+      "route": "/dse-wrap-2026-11-17",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-18.html",
+      "slug": "dse-wrap-2026-11-18",
+      "route": "/dse-wrap-2026-11-18",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-19.html",
+      "slug": "dse-wrap-2026-11-19",
+      "route": "/dse-wrap-2026-11-19",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-20.html",
+      "slug": "dse-wrap-2026-11-20",
+      "route": "/dse-wrap-2026-11-20",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-23.html",
+      "slug": "dse-wrap-2026-11-23",
+      "route": "/dse-wrap-2026-11-23",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-24.html",
+      "slug": "dse-wrap-2026-11-24",
+      "route": "/dse-wrap-2026-11-24",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-25.html",
+      "slug": "dse-wrap-2026-11-25",
+      "route": "/dse-wrap-2026-11-25",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-26.html",
+      "slug": "dse-wrap-2026-11-26",
+      "route": "/dse-wrap-2026-11-26",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-27.html",
+      "slug": "dse-wrap-2026-11-27",
+      "route": "/dse-wrap-2026-11-27",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-11-30.html",
+      "slug": "dse-wrap-2026-11-30",
+      "route": "/dse-wrap-2026-11-30",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-01.html",
+      "slug": "dse-wrap-2026-12-01",
+      "route": "/dse-wrap-2026-12-01",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-02.html",
+      "slug": "dse-wrap-2026-12-02",
+      "route": "/dse-wrap-2026-12-02",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-03.html",
+      "slug": "dse-wrap-2026-12-03",
+      "route": "/dse-wrap-2026-12-03",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-04.html",
+      "slug": "dse-wrap-2026-12-04",
+      "route": "/dse-wrap-2026-12-04",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-07.html",
+      "slug": "dse-wrap-2026-12-07",
+      "route": "/dse-wrap-2026-12-07",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-08.html",
+      "slug": "dse-wrap-2026-12-08",
+      "route": "/dse-wrap-2026-12-08",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-10.html",
+      "slug": "dse-wrap-2026-12-10",
+      "route": "/dse-wrap-2026-12-10",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-11.html",
+      "slug": "dse-wrap-2026-12-11",
+      "route": "/dse-wrap-2026-12-11",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-14.html",
+      "slug": "dse-wrap-2026-12-14",
+      "route": "/dse-wrap-2026-12-14",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-15.html",
+      "slug": "dse-wrap-2026-12-15",
+      "route": "/dse-wrap-2026-12-15",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-16.html",
+      "slug": "dse-wrap-2026-12-16",
+      "route": "/dse-wrap-2026-12-16",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-17.html",
+      "slug": "dse-wrap-2026-12-17",
+      "route": "/dse-wrap-2026-12-17",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-18.html",
+      "slug": "dse-wrap-2026-12-18",
+      "route": "/dse-wrap-2026-12-18",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "dse-wrap-2026-12-21.html",
+      "slug": "dse-wrap-2026-12-21",
+      "route": "/dse-wrap-2026-12-21",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "index.html",
+      "slug": "",
+      "route": "/",
+      "status": "migrated",
+      "note": "Rebuilt as the Astro homepage with the new look."
+    },
+    {
+      "source": "investing-101-1.html",
+      "slug": "investing-101-1",
+      "route": "/investing-101-1",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "investing-101-2.html",
+      "slug": "investing-101-2",
+      "route": "/investing-101-2",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "investor-education.html",
+      "slug": "investor-education",
+      "route": "/investor-education",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "market-intelligence-archive.html",
+      "slug": "market-intelligence-archive",
+      "route": "/market-intelligence-archive",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "market-intelligence.html",
+      "slug": "market-intelligence",
+      "route": "/market-intelligence",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "privacy-policy.html",
+      "slug": "privacy-policy",
+      "route": "/privacy-policy",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "privacy.html",
+      "slug": "privacy",
+      "route": "/privacy",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "risk-profiler.html",
+      "slug": "risk-profiler",
+      "route": "/risk-profiler",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "terms-of-service.html",
+      "slug": "terms-of-service",
+      "route": "/terms-of-service",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    },
+    {
+      "source": "terms.html",
+      "slug": "terms",
+      "route": "/terms",
+      "status": "migrated",
+      "note": "Converted from HTML into the Astro content layer."
+    }
+  ],
+  "skipped": [
+    {
+      "source": "carousel.html",
+      "status": "not_migrated",
+      "note": "Unused experiment."
+    },
+    {
+      "source": "cp_old.html",
+      "status": "not_migrated",
+      "note": "Old current-prices draft."
+    },
+    {
+      "source": "dashboard.html",
+      "status": "not_migrated",
+      "note": "Mock client portal with fake holdings; not migrated as a live page."
+    },
+    {
+      "source": "dse-wrap-2026-09-18_test.html",
+      "status": "not_migrated",
+      "note": "Test wrap, not a published session."
+    },
+    {
+      "source": "footer.html",
+      "status": "not_migrated",
+      "note": "Footer fragment."
+    },
+    {
+      "source": "linkedin-banner.html",
+      "status": "not_migrated",
+      "note": "Social asset, not a site page."
+    },
+    {
+      "source": "linkedin-profile-pic.html",
+      "status": "not_migrated",
+      "note": "Social asset, not a site page."
+    },
+    {
+      "source": "live_site.html",
+      "status": "not_migrated",
+      "note": "Scratch copy of an older homepage, not a public route."
+    },
+    {
+      "source": "mammoth_output_10.html",
+      "status": "not_migrated",
+      "note": "Parser dump, not a public page."
+    },
+    {
+      "source": "mammoth_output_11.html",
+      "status": "not_migrated",
+      "note": "Parser dump, not a public page."
+    },
+    {
+      "source": "mammoth_output_12.html",
+      "status": "not_migrated",
+      "note": "Parser dump, not a public page."
+    },
+    {
+      "source": "mammoth_output_prices_12.html",
+      "status": "not_migrated",
+      "note": "Parser dump, not a public page."
+    },
+    {
+      "source": "monitoring.html",
+      "status": "not_migrated",
+      "note": "Restricted by .htaccess to a local IP range; not a public page."
+    },
+    {
+      "source": "old_archive.html",
+      "status": "not_migrated",
+      "note": "Superseded archive draft."
+    },
+    {
+      "source": "old_education.html",
+      "status": "not_migrated",
+      "note": "Superseded education draft."
+    },
+    {
+      "source": "preview_02sep.html",
+      "status": "not_migrated",
+      "note": "Preview artifact."
+    },
+    {
+      "source": "scratch1.html",
+      "status": "not_migrated",
+      "note": "Scratch file."
+    },
+    {
+      "source": "scratch2.html",
+      "status": "not_migrated",
+      "note": "Scratch file."
+    },
+    {
+      "source": "stationery.html",
+      "status": "not_migrated",
+      "note": "Internal asset page."
+    },
+    {
+      "source": "temp_new_14_wrap.html",
+      "status": "not_migrated",
+      "note": "Temporary wrap draft."
+    },
+    {
+      "source": "test_index.html",
+      "status": "not_migrated",
+      "note": "Test copy."
+    },
+    {
+      "source": "test_mi.html",
+      "status": "not_migrated",
+      "note": "Test copy."
+    },
+    {
+      "source": "wrap_template.html",
+      "status": "not_migrated",
+      "note": "Template, not a published page."
+    }
+  ]
+}
