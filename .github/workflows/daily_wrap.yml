@@ -29,7 +29,7 @@ jobs:
         run: pip install jinja2 pytest
 
       - name: Run pipeline tests
-        run: pytest -q tests/test_pipeline.py
+        run: python -m pytest -q tests/test_pipeline.py
 
       - name: Replay fixture into a temporary copy
         run: |
