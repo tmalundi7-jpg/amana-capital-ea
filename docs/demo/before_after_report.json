@@ -1,0 +1,95 @@
+{
+  "constraint": "Local demo only. Nothing was pushed or deployed.",
+  "baseline": {
+    "ok": false,
+    "issues": [
+      "DSEI mismatch across pages: {'homepage': '4451.62', 'current-prices': '4572.74', 'market-intelligence': '4451.62'}",
+      "current-prices DSEI is 4572.74, expected 4451.62",
+      "archive latest wrap is 2026-12-18, expected 2026-12-21",
+      "market-intelligence.html contains stray >>> markup"
+    ],
+    "found": {
+      "home_dsei": "4451.62",
+      "home_as_of": "Monday, 21 December 2026",
+      "home_wrap": "2026-12-21",
+      "prices_dsei": "4,572.74",
+      "prices_as_of": "Monday 21st December 2026",
+      "mi_dsei": "4,451.62",
+      "mi_wrap": "2026-12-21",
+      "archive_latest": "2026-12-18",
+      "mi_stray_markup": true
+    },
+    "expected_dsei_fmt": "4,451.62"
+  },
+  "legacy_generator": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/legacy/generate_daily_update_legacy.py\", line 121, in <module>\n    build()\n  File \"/workspace/legacy/generate_daily_update_legacy.py\", line 96, in build\n    mi_snippet = mi_template.render(data=data).replace('<!-- NEW_WRAP_ENTRY -->', '').strip()\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3/dist-packages/jinja2/environment.py\", line 1301, in render\n    self.environment.handle_exception()\n  File \"/usr/lib/python3/dist-packages/jinja2/environment.py\", line 936, in handle_exception\n    raise rewrite_traceback_stack(source=source)\n  File \"/workspace/demo_output/before/templates/market_intelligence_hub_template.html\", line 4, in top-level template code\n    <td><strong>{{ data.analysis.in_focus_title }}</strong><br><span style=\"font-size:0.85rem; color:#555;\">{{ data.analysis.in_focus_body[:100] }}...</span></td>\n\n  File \"/usr/lib/python3/dist-packages/jinja2/environment.py\", line 485, in getattr\n    return getattr(obj, attribute)\n           ^^^^^^^^^^^^^^^^^^^^^^^\njinja2.exceptions.UndefinedError: 'dict object' has no attribute 'analysis'\n",
+    "homepage_still_21_dec": true,
+    "prices_still_stale_dsei": true,
+    "prices_table_contains_july_ticker_close": true
+  },
+  "after_legacy": {
+    "ok": false,
+    "issues": [
+      "DSEI mismatch across pages: {'homepage': '4451.62', 'current-prices': '4572.74', 'market-intelligence': '4451.62'}",
+      "current-prices DSEI is 4572.74, expected 4451.62",
+      "archive latest wrap is 2026-12-18, expected 2026-12-21",
+      "market-intelligence.html contains stray >>> markup"
+    ],
+    "found": {
+      "home_dsei": "4451.62",
+      "home_as_of": "Monday, 21 December 2026",
+      "home_wrap": "2026-12-21",
+      "prices_dsei": "4,572.74",
+      "prices_as_of": "Monday 21st December 2026",
+      "mi_dsei": "4,451.62",
+      "mi_wrap": "2026-12-21",
+      "archive_latest": "2026-12-18",
+      "mi_stray_markup": true
+    },
+    "expected_dsei_fmt": "4,451.62"
+  },
+  "new_pipeline": {
+    "dry_run": false,
+    "date": "2026-12-21",
+    "wrap": "dse-wrap-2026-12-21.html",
+    "before": {
+      "ok": false,
+      "issues": [
+        "DSEI mismatch across pages: {'homepage': '4451.62', 'current-prices': '4572.74', 'market-intelligence': '4451.62'}",
+        "current-prices DSEI is 4572.74, expected 4451.62",
+        "archive latest wrap is 2026-12-18, expected 2026-12-21",
+        "market-intelligence.html contains stray >>> markup"
+      ],
+      "found": {
+        "home_dsei": "4451.62",
+        "home_as_of": "Monday, 21 December 2026",
+        "home_wrap": "2026-12-21",
+        "prices_dsei": "4,572.74",
+        "prices_as_of": "Monday 21st December 2026",
+        "mi_dsei": "4,451.62",
+        "mi_wrap": "2026-12-21",
+        "archive_latest": "2026-12-18",
+        "mi_stray_markup": true
+      },
+      "expected_dsei_fmt": "4,451.62"
+    },
+    "after": {
+      "ok": true,
+      "issues": [],
+      "found": {
+        "home_dsei": "4451.62",
+        "home_as_of": "Monday, 21 December 2026",
+        "home_wrap": "2026-12-21",
+        "prices_dsei": "4,451.62",
+        "prices_as_of": "Monday 21st December 2026",
+        "mi_dsei": "4,451.62",
+        "mi_wrap": "2026-12-21",
+        "archive_latest": "2026-12-21",
+        "mi_stray_markup": false
+      },
+      "expected_dsei_fmt": "4,451.62"
+    }
+  }
+}

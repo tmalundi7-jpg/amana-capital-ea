@@ -1,39 +1,38 @@
 ﻿name: Daily Wrap Automation
 
+# This workflow validates and generates locally in CI.
+# It never commits, pushes, or deploys. Production publishing stays a
+# reviewed change on a branch, not an automatic push to main.
+
 on:
-  push:
+  pull_request:
     paths:
-      - 'data/daily_data.json'
-    branches:
-      - main
+      - "data/**"
+      - "pipeline/**"
+      - "generate_daily_update.py"
+      - "templates/**"
   workflow_dispatch:
-  schedule:
-    - cron: '14:00 * * 1-5' # 5:00 PM EAT, Weekdays
 
 jobs:
-  generate-and-deploy:
+  validate-and-generate:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GH_PAT }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install jinja2
+        run: pip install jinja2 pytest
 
-      - name: Generate Daily Update
-        run: python generate_daily_update.py
+      - name: Run pipeline tests
+        run: pytest -q tests/test_pipeline.py
 
-      - name: Commit and Push Changes
+      - name: Replay fixture into a temporary copy
         run: |
-          git config --local user.email "automation@amana-capital-ea.co.tz"
-          git config --local user.name "Amana Automation Bot"
-          git add .
-          git commit -m "Auto-generate market update for date +'%Y-%m-%d'" || echo "No changes to commit"
-          git push origin main
+          mkdir -p /tmp/amana-replay
+          cp index.html current-prices.html market-intelligence.html market-intelligence-archive.html script.min.js dse-wrap-2026-12-21.html /tmp/amana-replay/
+          python generate_daily_update.py --root /tmp/amana-replay --data data/fixtures/2026-12-21.json

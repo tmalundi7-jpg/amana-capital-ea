@@ -1,0 +1,59 @@
+---
+import "../styles/theme.css";
+const { title, current = "" } = Astro.props;
+const links = [
+  ["/", "Home"],
+  ["/market-intelligence", "Research"],
+  ["/current-prices", "Prices"],
+  ["/dse-wrap/2026-12-21", "Latest wrap"],
+];
+---
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="demo-banner">LOCAL DEMO ONLY · NOT PUBLISHED · NEW LOOK, SAME BRAND COLOURS</div>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/">
+          <strong>AMANA CAPITAL</strong>
+          <span>East Africa Limited</span>
+        </a>
+        <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false">Menu</button>
+        <ul class="nav-links" id="navLinks">
+          {links.map(([href, label]) => (
+            <li><a href={href} aria-current={current === href ? "page" : undefined}>{label}</a></li>
+          ))}
+        </ul>
+      </div>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <div class="wrap">
+        <strong>AMANA CAPITAL EAST AFRICA</strong>
+        <div>Dar es Salaam · Tanzania · Registration Pending CMSA</div>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/market-intelligence">Research</a>
+          <a href="/current-prices">Current prices</a>
+          <a href="/dse-wrap/2026-12-21">Daily wrap</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const toggle = document.getElementById("navToggle");
+      const links = document.getElementById("navLinks");
+      toggle?.addEventListener("click", () => {
+        const open = links.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+    </script>
+  </body>
+</html>

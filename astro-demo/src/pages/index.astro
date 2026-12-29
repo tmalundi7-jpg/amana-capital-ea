@@ -1,0 +1,108 @@
+---
+import Base from "../layouts/Base.astro";
+import session from "../data/session.json";
+import { fmtIndex, fmtPct, fmtPts, ranked } from "../data/format.js";
+
+const { gainers, losers } = ranked(session.stocks);
+const ticks = [
+  ["DSEI", fmtIndex(session.dsei), fmtPts(session.dsei_change), session.dsei_change < 0 ? "down" : "up"],
+  ["TSI", fmtIndex(session.tsi), fmtPts(session.tsi_change), session.tsi_change < 0 ? "down" : "up"],
+  ...gainers.slice(0, 3).map((s) => [s.ticker, fmtPct(s.change_pct), "", "up"]),
+  ...losers.slice(0, 3).map((s) => [s.ticker, fmtPct(s.change_pct), "", "down"]),
+  ["Turnover", `TZS ${session.equity_turnover_bn}bn`, fmtPct(session.turnover_change_pct), session.turnover_change_pct < 0 ? "down" : "up"],
+];
+---
+<Base title="Amana Capital East Africa | Tanzania Custom Research" current="/">
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">Tanzania · DSE research</div>
+      <h1>Intelligence that<br /><em>builds wealth</em></h1>
+      <p>Actionable insights, data and analysis for investors navigating Tanzania's capital markets. CMSA registration is pending — the firm publishes as an independent research house.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="/dse-wrap/2026-12-21">Read today's wrap</a>
+        <a class="btn btn-ghost" href="/current-prices">See closing prices</a>
+      </div>
+    </div>
+    <div class="hero-photo" role="img" aria-label="Dar es Salaam harbour"></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      {[...ticks, ...ticks].map((item) => (
+        <span class="tick-item"><b>{item[0]}</b> {item[1]} {item[2] && <span class={item[3]}>{item[2]}</span>}</span>
+      ))}
+    </div>
+  </div>
+
+  <section class="section board">
+    <div class="wrap">
+      <div class="kicker">Session board</div>
+      <h2>Dar es Salaam Stock Exchange</h2>
+      <p class="lede">End-of-day figures from the content file for {session.display_date}. Daily updates change this JSON, not the page markup.</p>
+      <div class="desk">
+        <div class="quote-grid">
+          <article class="quote">
+            <div class="label">DSE All Share Index</div>
+            <div class="value">{fmtIndex(session.dsei)}</div>
+            <div class={session.dsei_change < 0 ? "down" : "up"}>{fmtPts(session.dsei_change)} pts · {fmtPct(session.dsei_change_pct)}</div>
+          </article>
+          <article class="quote">
+            <div class="label">Tanzania Share Index</div>
+            <div class="value">{fmtIndex(session.tsi)}</div>
+            <div class={session.tsi_change < 0 ? "down" : "up"}>{fmtPts(session.tsi_change)} pts · {fmtPct(session.tsi_change_pct)}</div>
+          </article>
+          <article class="quote">
+            <div class="label">Equity turnover</div>
+            <div class="value">TZS {session.equity_turnover_bn}bn</div>
+            <div class={session.turnover_change_pct < 0 ? "down" : "up"}>{fmtPct(session.turnover_change_pct)} vs previous session</div>
+          </article>
+        </div>
+        <div class="movers">
+          <div class="mover-card">
+            <h3>Top gainers</h3>
+            {gainers.slice(0, 3).map((s) => (
+              <div class="mover-row"><span>{s.ticker}</span><span class="up">{fmtPct(s.change_pct)}</span></div>
+            ))}
+          </div>
+          <div class="mover-card">
+            <h3>Top losers</h3>
+            {losers.slice(0, 3).map((s) => (
+              <div class="mover-row"><span>{s.ticker}</span><span class="down">{fmtPct(s.change_pct)}</span></div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="kicker">Daily DSE Wrap · {session.display_date}</div>
+      <div class="wrap-feature">
+        <div>
+          <h3>{session.headline}</h3>
+          <p>{session.lead.split("\n\n")[0]}</p>
+          <a class="btn btn-gold" href={`/dse-wrap/${session.date}`}>Read the full wrap</a>
+        </div>
+        <aside class="stat-rail">
+          <div><span>DSEI</span><strong>{fmtIndex(session.dsei)}</strong></div>
+          <div><span>Turnover</span><strong>TZS {session.equity_turnover_bn}bn</strong></div>
+          <div><span>Top gainer</span><strong>{gainers[0].ticker} {fmtPct(gainers[0].change_pct)}</strong></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section board">
+    <div class="wrap">
+      <div class="kicker">Who we are</div>
+      <h2>Four governing principles</h2>
+      <div class="principles">
+        <article class="principle"><b>01</b><h3>Integrity First</h3><p>Accuracy and independence in every report.</p></article>
+        <article class="principle"><b>02</b><h3>Long-Horizon Thinking</h3><p>Multi-year conviction, not quarterly noise.</p></article>
+        <article class="principle"><b>03</b><h3>Regional Intelligence</h3><p>East African frontier knowledge, on the ground.</p></article>
+        <article class="principle"><b>04</b><h3>Disciplined Conviction</h3><p>Intrinsic value, never sentiment.</p></article>
+      </div>
+    </div>
+  </section>
+</Base>

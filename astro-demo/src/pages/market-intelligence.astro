@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+import session from "../data/session.json";
+import { fmtIndex, fmtPct } from "../data/format.js";
+---
+<Base title="Market Intelligence | Amana Capital EA" current="/market-intelligence">
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="kicker" style="color: var(--gold);">Research and analysis</div>
+      <h1>Market intelligence</h1>
+      <p>One content file drives the session board and the latest wrap link. Adding tomorrow's wrap means adding tomorrow's JSON, not patching this page by hand.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="quote-grid">
+        <article class="quote"><div class="label">DSEI</div><div class="value">{fmtIndex(session.dsei)}</div></article>
+        <article class="quote"><div class="label">TSI</div><div class="value">{fmtIndex(session.tsi)}</div></article>
+        <article class="quote"><div class="label">Turnover</div><div class="value">TZS {session.equity_turnover_bn}bn</div></article>
+      </div>
+      <article class="article">
+        <div class="kicker">{session.display_date}</div>
+        <h2>{session.headline}</h2>
+        <p>{session.lead.split("\n\n")[0]}</p>
+        <p>DSEI {fmtIndex(session.dsei)} ({fmtPct(session.dsei_change_pct)}).</p>
+        <a class="btn btn-gold" href={`/dse-wrap/${session.date}`}>Read the wrap</a>
+      </article>
+    </div>
+  </section>
+</Base>

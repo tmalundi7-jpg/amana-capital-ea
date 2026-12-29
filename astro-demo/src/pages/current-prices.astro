@@ -1,0 +1,42 @@
+---
+import Base from "../layouts/Base.astro";
+import session from "../data/session.json";
+import { fmtIndex, fmtPct, traded } from "../data/format.js";
+
+const rows = traded(session.stocks);
+---
+<Base title="Current Prices | Amana Capital East Africa" current="/current-prices">
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="kicker" style="color: var(--gold);">Market data</div>
+      <h1>Current prices</h1>
+      <p>End-of-day closing prices for {session.display_date}. The board and table are rendered from the same session file as the homepage.</p>
+    </div>
+  </section>
+  <section class="section board">
+    <div class="wrap">
+      <div class="quote-grid">
+        <article class="quote"><div class="label">DSEI</div><div class="value">{fmtIndex(session.dsei)}</div><div class="down">{fmtPct(session.dsei_change_pct)}</div></article>
+        <article class="quote"><div class="label">TSI</div><div class="value">{fmtIndex(session.tsi)}</div><div class="up">{fmtPct(session.tsi_change_pct)}</div></article>
+        <article class="quote"><div class="label">Turnover / deals</div><div class="value">{session.equity_turnover_bn}bn</div><div>{session.deals.toLocaleString("en-GB")} deals</div></article>
+      </div>
+      <div class="article">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ticker</th><th class="num">Last (TZS)</th><th class="num">Chg %</th><th class="num">Volume</th></tr></thead>
+            <tbody>
+              {rows.map((s) => (
+                <tr>
+                  <td>{s.ticker}</td>
+                  <td class="num">{Number(s.close).toLocaleString("en-GB")}</td>
+                  <td class={`num ${s.change_pct > 0 ? "up" : s.change_pct < 0 ? "down" : ""}`}>{fmtPct(s.change_pct)}</td>
+                  <td class="num">{Number(s.volume).toLocaleString("en-GB")}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

@@ -8,16 +8,29 @@ jobs:
   verify-data:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate Today's Date String
-        id: date
-        run: echo "DATE=$(date +'%Y-%m-%d')" >> $GITHUB_ENV
-      
-      - name: Verify Wrap Exists
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Find latest published wrap in the repo
+        id: latest
         run: |
-          HTTP_STATUS=$(curl -o /dev/null -s -w "%{http_code}\n" https://www.amana-capital-ea.co.tz/dse-wrap-${{ env.DATE }}.html)
-          if [ "$HTTP_STATUS" -ne 200 ]; then
-            echo "Error: Daily Wrap for ${{ env.DATE }} is missing!"
+          LATEST=$(ls dse-wrap-????-??-??.html | sort | tail -n 1)
+          DATE=${LATEST#dse-wrap-}
+          DATE=${DATE%.html}
+          echo "DATE=$DATE" >> "$GITHUB_ENV"
+          echo "FILE=$LATEST" >> "$GITHUB_ENV"
+
+      - name: Verify latest wrap is reachable
+        run: |
+          HTML_STATUS=$(curl -o /dev/null -s -w "%{http_code}\n" "https://www.amana-capital-ea.co.tz/${FILE}")
+          CLEAN_STATUS=$(curl -o /dev/null -s -w "%{http_code}\n" "https://www.amana-capital-ea.co.tz/dse-wrap-${DATE}")
+          if [ "$HTML_STATUS" != "200" ] && [ "$CLEAN_STATUS" != "200" ]; then
+            echo "Error: Latest wrap ${FILE} is not reachable on the live site."
             exit 1
-          else
-            echo "Daily wrap is live."
           fi
+          echo "Latest wrap ${FILE} is live."
+
+      - name: Check public pages agree on the DSEI
+        run: |
+          python3 -m pip install --quiet jinja2
+          python3 check_consistency.py --root . --date "${DATE}"
