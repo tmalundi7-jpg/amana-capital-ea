@@ -1,0 +1,130 @@
+{
+  "migrated_expected": 182,
+  "migrated_present": 182,
+  "missing_routes": [],
+  "skipped": [
+    {
+      "source": "carousel.html",
+      "status": "not_migrated",
+      "note": "Unused experiment."
+    },
+    {
+      "source": "cp_old.html",
+      "status": "not_migrated",
+      "note": "Old current-prices draft."
+    },
+    {
+      "source": "dashboard.html",
+      "status": "not_migrated",
+      "note": "Mock client portal with fake holdings; not migrated as a live page."
+    },
+    {
+      "source": "dse-wrap-2026-09-18_test.html",
+      "status": "not_migrated",
+      "note": "Test wrap, not a published session."
+    },
+    {
+      "source": "footer.html",
+      "status": "not_migrated",
+      "note": "Footer fragment."
+    },
+    {
+      "source": "linkedin-banner.html",
+      "status": "not_migrated",
+      "note": "Social asset, not a site page."
+    },
+    {
+      "source": "linkedin-profile-pic.html",
+      "status": "not_migrated",
+      "note": "Social asset, not a site page."
+    },
+    {
+      "source": "live_site.html",
+      "status": "not_migrated",
+      "note": "Scratch copy of an older homepage, not a public route."
+    },
+    {
+      "source": "mammoth_output_10.html",
+      "status": "not_migrated",
+      "note": "Parser dump, not a public page."
+    },
+    {
+      "source": "mammoth_output_11.html",
+      "status": "not_migrated",
+      "note": "Parser dump, not a public page."
+    },
+    {
+      "source": "mammoth_output_12.html",
+      "status": "not_migrated",
+      "note": "Parser dump, not a public page."
+    },
+    {
+      "source": "mammoth_output_prices_12.html",
+      "status": "not_migrated",
+      "note": "Parser dump, not a public page."
+    },
+    {
+      "source": "monitoring.html",
+      "status": "not_migrated",
+      "note": "Restricted by .htaccess to a local IP range; not a public page."
+    },
+    {
+      "source": "old_archive.html",
+      "status": "not_migrated",
+      "note": "Superseded archive draft."
+    },
+    {
+      "source": "old_education.html",
+      "status": "not_migrated",
+      "note": "Superseded education draft."
+    },
+    {
+      "source": "preview_02sep.html",
+      "status": "not_migrated",
+      "note": "Preview artifact."
+    },
+    {
+      "source": "scratch1.html",
+      "status": "not_migrated",
+      "note": "Scratch file."
+    },
+    {
+      "source": "scratch2.html",
+      "status": "not_migrated",
+      "note": "Scratch file."
+    },
+    {
+      "source": "stationery.html",
+      "status": "not_migrated",
+      "note": "Internal asset page."
+    },
+    {
+      "source": "temp_new_14_wrap.html",
+      "status": "not_migrated",
+      "note": "Temporary wrap draft."
+    },
+    {
+      "source": "test_index.html",
+      "status": "not_migrated",
+      "note": "Test copy."
+    },
+    {
+      "source": "test_mi.html",
+      "status": "not_migrated",
+      "note": "Test copy."
+    },
+    {
+      "source": "wrap_template.html",
+      "status": "not_migrated",
+      "note": "Template, not a published page."
+    }
+  ],
+  "internal_refs_checked": 4115,
+  "broken_count": 1,
+  "broken": [
+    {
+      "from": "dse-wrap-2026-07-24/index.html",
+      "href": "/education/building-your-portfolio"
+    }
+  ]
+}

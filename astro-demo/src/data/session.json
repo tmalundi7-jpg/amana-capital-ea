@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-21",
+  "display_date": "Monday, 21st December 2026",
+  "headline": "No Blocks, 3,500 Deals — the Everyday Board Jumps Two-Thirds While the Indices Split",
+  "lead": "The Dar es Salaam Stock Exchange printed TZS 1.94 billion of equity turnover on Monday — down 64.2% on Friday's headline, and that comparison says almost nothing, because 78.5% of Friday's headline was two pre-arranged block trades and Monday had no blocks at all. The honest comparison is with Friday's everyday board: about TZS 1,166.27 million then, TZS 1,940.30 million now, up 66.4%, on 997,144 shares in 3,500 deals — shares up 74.4% and deals up 87.0% on Friday's everyday board. The indices split: the DSE All Share Index eased 0.17% while the Tanzania Share Index gained 0.16%, with commercial services up 1.98% and industrials up 0.49% while banks fell 0.31% — and breadth at 7 counters up against 9 down, with 15 flat. The foreign flow turned to the selling side: foreigners bought TZS 5.02 million, 0.26% of buying, and sold TZS 12.42 million, 0.64% of selling, a net outflow of TZS 7.40 million after two sessions with no foreign selling. And the bond board printed TZS 5.25 billion in 14 deals, up 254.7% on Friday's TZS 1.48 billion, with yields printed from 10.0021% on a 15-year bond to 14.7691% on a 20-year bond.\n\nThree caveats belong at the top of this wrap. First, the headline needs Friday's blocks stripped out before it means anything: Friday's TZS 5,415.37 million headline carried a CRDB block and an NMB block worth about TZS 4,249.09 million at their implied values, so Monday's TZS 1,940.30 million is best read against Friday's everyday board of about TZS 1,166.27 million — and on that reading Monday was a much busier session, not a quieter one. Second, the figures below come from the exchange's full official report, read in full from the exchange's own detail page; no separate Market Indices table is printed this session, so the index values are the Key Market Indicators values, and the exchange's comparison columns again skip the previous session — they compare Monday against Monday 30 November, not Friday 18 December — so the index and currency moves below are computed against Friday's values, per the exchange's own convention of measuring change against the previous session's close. Third, small gaps are carried as printed: the equity table's per-counter turnover rows sum to TZS 20 below the printed table total, and no block-trade paragraph or table appears in the report body at all. Nothing below is estimated.",
+  "dsei": 4451.62,
+  "dsei_prev": 4459.04,
+  "dsei_change": -7.42,
+  "dsei_change_pct": -0.17,
+  "tsi": 9969.93,
+  "tsi_prev": 9954.4,
+  "tsi_change": 15.53,
+  "tsi_change_pct": 0.16,
+  "equity_turnover_bn": 1.94,
+  "turnover_note": "TZS 1.94 bn, all everyday",
+  "turnover_change_pct": -64.2,
+  "shares_traded": 997144,
+  "deals": 3500,
+  "bond_turnover_bn": 5.25,
+  "etf_turnover_m": 115.9,
+  "foreign_buy_pct": 0.26,
+  "foreign_sell_pct": 0.64,
+  "previous_session_label": "Friday 18 Dec",
+  "snapshot_prev_label": null,
+  "in_focus": {
+    "title": "A Busier Board, a Split Tape — and Foreign Selling Returns",
+    "text": "A headline down 64.2% sounds like a market that emptied — Monday is a market that filled up, once Friday's arrangements are set aside. Friday's everyday board printed about TZS 1,166.27 million in 1,872 deals; Monday's board printed TZS 1,940.30 million in 3,500 deals, up 66.4% in value and 87.0% in deals, with no blocks anywhere in the report. And the foreign flow changed direction — foreigners bought TZS 5.02 million (0.26% of buying) and sold TZS 12.42 million (0.64% of selling), a net outflow of TZS 7.40 million after two sessions with no foreign selling at all. The amounts are still small beside the board; the direction, after two quiet sessions, is against the market.\n\n\nBut Monday is not only a busier-board story, and that is what makes it interesting. The ETF board printed TZS 115.90 million — down 32.3% on Friday's everyday board — on 740,626 shares in 325 deals, and most of it was one counter: ZAN TIMIZA ETF traded 702,997 shares at 120, about TZS 83.81 million and about 72.3% of ETF turnover, while IEACLC-ETF traded 19,277 shares at 1,350 and VERTEX-ETF fell 4.29% to 335 on 18,352 shares. The bond board went the other way: TZS 5.25 billion in just 14 deals, up 254.7% on Friday's TZS 1.48 billion, with the largest ticket a 25-year 12.75% bond of TZS 2.48 billion face value across 7 deals, and yields printed from 10.0021% on a 15-year bond to 14.7691% on a 20-year bond. And the indices split: the DSE All Share Index eased 0.17% to 4,451.62, while the Tanzania Share Index gained 0.16% to 9,969.93 — the domestic index's second straight rise, even as the all-share index slipped on the banks.\n\n\nThe day's sharpest moves were again at the edges. NMG rose 7.41% to 290 with no trade printed, reversing Friday's no-trade fall — three sessions, three large moves, no shares traded. MBP fell 6.05% to 2,020 on 3,394 shares with sellers waiting in size, and MCB fell 5.80% to 325 on 80,159 shares, a second straight fall on heavy volume. NICO rose 3.88% to 3,480 on 4,849 shares, and Vodacom rose 2.11% to 1,450 on 44,347 shares with no shares offered at the close. At the centre, the heavyweights split — CRDB flat at 2,740 on 357,007 shares, NMB down 0.53% to 1,880 on 359,072 shares with sellers waiting in size — and together they were about 85.2% of the board's turnover.\n\n\nMonday's closes set Tuesday's trading bands. The table below shows the allowed range for widely held stocks on Tuesday 22 December:\n\n\n\n\n\n\nCounterMonday Close (TZS)BandTuesday Upper Limit (TZS)Tuesday Lower Limit (TZS)\n\n\n\nCRDB2,7405%2,877.002,603.00\nNMB1,8805%1,974.001,786.00\nVODA1,4505%1,522.501,377.50\nTBL10,0602%10,261.209,858.80\nTCC14,4702%14,759.4014,180.60\nDCB¹43015%494.50365.50\n\n\n\n¹ Smaller counters trade under a wider 15% band. Note that very large companies with fewer shares in issue, such as TBL and TCC, trade under a tighter 2% band — always confirm the applicable band with your broker or the DSE before placing an order.\n\n\nThe band is also the reason Monday's moves look different at the centre and the edges: the wider 15% band on smaller counters contained MBP's 6.05% fall and MCB's 5.80% fall without drama, while the heavyweights under 5% bands moved less than 2.2%. The band does not cause the move — it only sets how far the move can go in one day. NMG is the other side of the same lesson: a smaller counter whose price rose 7.41% on no volume at all, which says the level was reset, not tested.\n\n\nFor a complete guide to interpreting market data, read our article Understanding Market Data.\n\n\n---"
+  },
+  "bonds": {
+    "title": "TZS 5.25 Billion in 14 Deals — Fewer, Larger Tickets",
+    "text": "Bond trading printed a headline TZS 5.25 billion across 14 deals on Monday, up from TZS 1.48 billion on Friday — up 254.7% in value on fewer deals — with a transaction value of TZS 6.11 billion on the government board against face value of TZS 5.25 billion, and no corporate bond activity at all. The largest ticket was the 25-year 12.75% bond, which traded TZS 2.48 billion in face value in 7 deals at 117.8830%, 120.0002%, 121.0862%, 121.4262%, 121.6306% and 124.8802% of par (yields 10.2216% to 10.9103%). The rest was concentrated in three more lines: the 25-year 12.56% bond traded TZS 1.60 billion in face value in 2 deals at 108.0000% and 118.6655% of par (yields 11.7044% and 10.6459%), the 15-year 13.50% bond traded TZS 0.82 billion in face value in 2 deals at 110.0001% and 120.0077% of par (yields 11.8335% and 10.0021% — the session's lowest), and the 20-year 15.49% bond traded TZS 0.36 billion in face value in 3 deals at 110.0000%, 113.0000% and 134.5154% of par (yields 10.7447% to 14.7691% — the session's highest). Yields ARE printed this session — the report carries a Daily Price Information table — ranging from 10.0021% (15-year 13.50%) to 14.7691% (20-year 15.49%).\n\n\nThe ETF board printed TZS 115.90 million, down 32.3% on Friday's everyday TZS 171.13 million, on 740,626 shares in 325 deals — but the share count tells a different story from the value: ZAN TIMIZA ETF alone traded 702,997 shares at 120, about TZS 83.81 million and about 72.3% of ETF turnover, with IEACLC-ETF adding 19,277 shares at 1,350 and VERTEX-ETF 18,352 shares at 335, down 4.29%.\n\n\n---"
+  },
+  "outlook": "Near-Term (coming week):\n\n\n\nThe first question for Tuesday is whether the everyday board holds near TZS 1.94 billion and 3,500 deals, or Monday was a one-session step up — there were no blocks to strip out, so the headline and the everyday board are the same number.\nForeign flow printed on the selling side on Monday — selling TZS 12.42 million against buying of TZS 5.02 million. Watch whether Tuesday's foreign selling grows, or the footprint falls back toward zero.\nMCB's 5.80% fall to 325 came on 80,159 shares, a second straight fall. Watch whether Tuesday finds buyers above 325 or the fall continues.\nMBP's 6.05% fall to 2,020 made it the session's biggest faller, with sellers waiting in size. Watch whether Tuesday trades above 2,020 or the drift continues.\nNICO's 3.88% rise to 3,480 was the session's biggest traded gain. Watch whether Tuesday trades above 3,480 or the rise fades.\nNMG's 7.41% rise to 290 came with no trade printed, after Friday's 5.26% no-trade fall. Watch for a printed trade in NMG — a trade would test the level; another no-trade move would say the price is still being set without buyers and sellers meeting.\nKA printed no trade for a twentieth straight session, holding at 105. Watch for a printed trade in KA — a trade would say the market has found a level it will transact at; continued silence would say the price is being set without buyers or sellers meeting.\nThe bond board printed TZS 5.25 billion in 14 deals after Friday's TZS 1.48 billion. Watch whether Tuesday's bond board holds near that scale or falls back toward the everyday level.\nThe ETF board's turnover printed TZS 115.90 million, with ZAN TIMIZA ETF carrying about 72.3% of it on 702,997 shares. Watch whether Tuesday's ETF board stays that concentrated.\n\nMedium-Term (Q4 2026 — the fourth quarter of 2026):\n\n\n\nDividend-season positioning typically begins in the final quarter — high-yield counters like TBL (7.7% net) and TCC (6.9% net) tend to attract attention. TBL rose 0.30% to 10,060 on Monday; TCC rose 0.07% to 14,470.\nThe bond market's yields are printed again this session — from 10.0021% on a 15-year bond to 14.7691% on a 20-year bond.\n\nLong-Term:\n\n\nA market whose everyday board jumps two-thirds in value and nearly doubles in deals — while foreigners return to the selling side in small size, the indices split and the sharpest moves stay at the edges — is a market getting busier, not breaking. The domestic flow that carried Monday's board did so with a small foreign outflow against it. That breadth of activity at the centre, not the noise at the edges, is what long-term compounding is built on. For the week so far, the indices are split from Friday's closes — the DSE All Share Index down 0.17% and the Tanzania Share Index up 0.16% — one session in, and the domestic index is holding its recovery while the all-share index waits on the banks.\n\n---",
+  "approach": "Combine the Daily Wrap with our education series. If price bands, block trades or VWAP are new concepts, read Stocks, Bonds, and exchange-traded funds (ETFs) and Understanding Market Data.\nMaintain a diversified portfolio. Spread capital across banks, industrials, consumer goods, and bonds rather than concentrating in a single counter.\nThink in years, not days. A headline down 64.2% sounds like a collapse until you learn the everyday board rose 66.4%. The steady compounding of well-managed companies is the signal.\nRemember that all investments carry risk. Never invest money you cannot afford to lose, and always do your own research.",
+  "framework": "No blocks, 3,500 deals, and an everyday board up two-thirds — because arrangements measure arrangements, not appetite, while the indices split and foreign selling returned in small size. Headlines measure how much changed hands; prices measure what it was worth, and volume measures whether it meant anything. On Monday, the first number measured a busier board than Friday's headline ever did, the second split at the centre and swung at the edges, and the third said: 3,500 deals, and a market trading with itself again.  ---  For general informational and educational purposes only; not financial, legal, or tax advice. All investment decisions are solely your responsibility. Capital is at risk, and past performance does not guarantee future results. Amana Capital East Africa Limited registration under Capital Markets and Securities Authority (CMSA), Tanzania is pending. Registration does not imply CMSA endorsement.",
+  "stocks": [
+    {
+      "ticker": "NMG",
+      "close": 290.0,
+      "change_pct": 7.41,
+      "volume": 0,
+      "traded": false
+    },
+    {
+      "ticker": "NICO",
+      "close": 3480.0,
+      "change_pct": 3.88,
+      "volume": 4849,
+      "traded": true,
+      "turnover": 16910000.0
+    },
+    {
+      "ticker": "VODA",
+      "close": 1450.0,
+      "change_pct": 2.11,
+      "volume": 44347,
+      "traded": true,
+      "turnover": 64080000.0
+    },
+    {
+      "ticker": "TCCL",
+      "close": 4450.0,
+      "change_pct": 2.06,
+      "volume": 3976,
+      "traded": true,
+      "turnover": 17690000.0
+    },
+    {
+      "ticker": "TPCC",
+      "close": 5270.0,
+      "change_pct": 0.38,
+      "volume": 3063,
+      "traded": true,
+      "turnover": 16160000.0
+    },
+    {
+      "ticker": "TBL",
+      "close": 10060.0,
+      "change_pct": 0.3,
+      "volume": 1691,
+      "traded": true,
+      "turnover": 17010000.0
+    },
+    {
+      "ticker": "TCC",
+      "close": 14470.0,
+      "change_pct": 0.07,
+      "volume": 247,
+      "traded": true,
+      "turnover": 3570000.0
+    },
+    {
+      "ticker": "AFRIPRISE",
+      "close": 705.0,
+      "change_pct": 0.0,
+      "volume": 63722,
+      "traded": true,
+      "turnover": 44810000.0
+    },
+    {
+      "ticker": "JATU",
+      "close": 150.0,
+      "change_pct": 0.0,
+      "volume": 0,
+      "traded": false
+    },
+    {
+      "ticker": "JHL",
+      "close": 8700.0,
+      "change_pct": 0.0,
+      "volume": 0,
+      "traded": false
+    },
+    {
+      "ticker": "KA",
+      "close": 105.0,
+      "change_pct": 0.0,
+      "volume": 0,
+      "traded": false
+    },
+    {
+      "ticker": "KCB",
+      "close": 1960.0,
+      "change_pct": 0.0,
+      "volume": 9124,
+      "traded": true,
+      "turnover": 17840000.0
+    },
+    {
+      "ticker": "MUCOBA",
+      "close": 360.0,
+      "change_pct": 0.0,
+      "volume": 5530,
+      "traded": true,
+      "turnover": 1990000.0
+    },
+    {
+      "ticker": "PAL",
+      "close": 260.0,
+      "change_pct": 0.0,
+      "volume": 7975,
+      "traded": true,
+      "turnover": 2089999.9999999998
+    },
+    {
+      "ticker": "SWALA",
+      "close": 450.0,
+      "change_pct": 0.0,
+      "volume": 0,
+      "traded": false
+    },
+    {
+      "ticker": "TOL",
+      "close": 1280.0,
+      "change_pct": 0.0,
+      "volume": 3910,
+      "traded": true,
+      "turnover": 4990000.0
+    },
+    {
+      "ticker": "TTP",
+      "close": 350.0,
+      "change_pct": 0.0,
+      "volume": 340,
+      "traded": true,
+      "turnover": 110000.0
+    },
+    {
+      "ticker": "USL",
+      "close": 25.0,
+      "change_pct": 0.0,
+      "volume": 0,
+      "traded": false
+    },
+    {
+      "ticker": "YETU",
+      "close": 510.0,
+      "change_pct": 0.0,
+      "volume": 0,
+      "traded": false
+    },
+    {
+      "ticker": "IEACLC-ETF",
+      "close": 1350.0,
+      "change_pct": 0.0,
+      "volume": 19277,
+      "traded": true
+    },
+    {
+      "ticker": "ZAN TIMIZA ETF",
+      "close": 120.0,
+      "change_pct": 0.0,
+      "volume": 702997,
+      "traded": true
+    },
+    {
+      "ticker": "NMB",
+      "close": 1880.0,
+      "change_pct": -0.53,
+      "volume": 359072,
+      "traded": true,
+      "turnover": 676190000.0
+    },
+    {
+      "ticker": "DSE",
+      "close": 6600.0,
+      "change_pct": -0.9,
+      "volume": 2182,
+      "traded": true,
+      "turnover": 14390000.0
+    },
+    {
+      "ticker": "MKCB",
+      "close": 3550.0,
+      "change_pct": -1.11,
+      "volume": 3209,
+      "traded": true,
+      "turnover": 11390000.0
+    },
+    {
+      "ticker": "DCB",
+      "close": 430.0,
+      "change_pct": -1.15,
+      "volume": 42217,
+      "traded": true,
+      "turnover": 18190000.0
+    },
+    {
+      "ticker": "SWIS",
+      "close": 2510.0,
+      "change_pct": -1.57,
+      "volume": 1130,
+      "traded": true,
+      "turnover": 2830000.0
+    },
+    {
+      "ticker": "EABL",
+      "close": 5800.0,
+      "change_pct": -2.36,
+      "volume": 0,
+      "traded": false
+    },
+    {
+      "ticker": "VERTEX-ETF",
+      "close": 335.0,
+      "change_pct": -4.29,
+      "volume": 18352,
+      "traded": true
+    },
+    {
+      "ticker": "MCB",
+      "close": 325.0,
+      "change_pct": -5.8,
+      "volume": 80159,
+      "traded": true,
+      "turnover": 26160000.0
+    },
+    {
+      "ticker": "MBP",
+      "close": 2020.0,
+      "change_pct": -6.05,
+      "volume": 3394,
+      "traded": true,
+      "turnover": 6880000.0
+    },
+    {
+      "ticker": "CRDB",
+      "close": 2740.0,
+      "change_pct": 0.0,
+      "volume": 357007,
+      "traded": true,
+      "turnover": 977040000.0
+    }
+  ],
+  "block_trades": [],
+  "source": "dse-wrap-2026-12-21.html",
+  "replay_of_published_session": true,
+  "session_label": "Monday 21 Dec"
+}

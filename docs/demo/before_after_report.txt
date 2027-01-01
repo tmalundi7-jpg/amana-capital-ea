@@ -1,0 +1,26 @@
+Amana Capital EA — publishing upgrade demo
+Local only. Nothing pushed or deployed.
+
+BASELINE (current published pages)
+  consistent: False
+  - DSEI mismatch across pages: {'homepage': '4451.62', 'current-prices': '4572.74', 'market-intelligence': '4451.62'}
+  - current-prices DSEI is 4572.74, expected 4451.62
+  - archive latest wrap is 2026-12-18, expected 2026-12-21
+  - market-intelligence.html contains stray >>> markup
+
+LEGACY generate_daily_update.py on a copy of the site
+  return code: 1
+  homepage still 21 Dec: True
+  prices still show stale DSEI 4,572.74: True
+  prices table rewritten with stale July closes: True
+  consistent after legacy run: False
+  - DSEI mismatch across pages: {'homepage': '4451.62', 'current-prices': '4572.74', 'market-intelligence': '4451.62'}
+  - current-prices DSEI is 4572.74, expected 4451.62
+  - archive latest wrap is 2026-12-18, expected 2026-12-21
+  - market-intelligence.html contains stray >>> markup
+
+NEW pipeline replay of the published 21 Dec 2026 session
+  wrap: dse-wrap-2026-12-21.html
+  consistent after upgrade: True
+
+Open /workspace/demo_output/after/index.html and /workspace/demo_output/after/current-prices.html to review.

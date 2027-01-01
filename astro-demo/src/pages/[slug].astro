@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+
+export function getStaticPaths() {
+  const pages = import.meta.glob("../data/pages/*.json", { eager: true });
+  return Object.values(pages).map((mod) => {
+    const page = mod.default ?? mod;
+    return { params: { slug: page.slug }, props: { page } };
+  });
+}
+
+const { page } = Astro.props;
+---
+<Base title={page.title} current={`/${page.slug}`} legacyStyles={true}>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="kicker" style="color: var(--gold);">Amana Capital East Africa</div>
+      <h1>{page.title.split("|")[0].trim()}</h1>
+    </div>
+  </section>
+  <div class="wrap">
+    <article class="article migrated-content">
+      {page.css && <style set:html={page.css} />}
+      <div set:html={page.html} />
+    </article>
+  </div>
+  {page.scripts?.map((script) =>
+    script.src ? <script src={script.src} defer></script> : <script is:inline set:html={script.body} />
+  )}
+</Base>

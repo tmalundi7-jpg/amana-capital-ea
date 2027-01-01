@@ -1,0 +1,66 @@
+---
+import Base from "../../layouts/Base.astro";
+import session from "../../data/session.json";
+import { fmtIndex, fmtPct, ranked } from "../../data/format.js";
+
+export function getStaticPaths() {
+  return [{ params: { date: session.date } }];
+}
+
+const { date } = Astro.params;
+if (date !== session.date) {
+  throw new Error(`No wrap content for ${date}`);
+}
+const { gainers, losers } = ranked(session.stocks);
+const movers = [...session.stocks].sort((a, b) => b.change_pct - a.change_pct);
+---
+<Base title={`Daily DSE Wrap | ${session.display_date}`} current={`/dse-wrap/${session.date}`}>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="kicker" style="color: var(--gold);">Daily DSE Wrap</div>
+      <h1>{session.display_date}</h1>
+      <p>{session.headline}</p>
+    </div>
+  </section>
+  <div class="wrap">
+    <article class="article">
+      <p>{session.lead.split("\n\n")[0]}</p>
+      <h2>1. Market snapshot</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Metric</th><th>Previous</th><th>This session</th></tr></thead>
+          <tbody>
+            <tr><td>DSEI</td><td>{fmtIndex(session.dsei_prev)}</td><td>{fmtIndex(session.dsei)} ({fmtPct(session.dsei_change_pct)})</td></tr>
+            <tr><td>TSI</td><td>{fmtIndex(session.tsi_prev)}</td><td>{fmtIndex(session.tsi)} ({fmtPct(session.tsi_change_pct)})</td></tr>
+            <tr><td>Equity turnover</td><td>—</td><td>TZS {session.equity_turnover_bn} bn</td></tr>
+            <tr><td>Shares / deals</td><td>—</td><td>{session.shares_traded.toLocaleString("en-GB")} / {session.deals.toLocaleString("en-GB")}</td></tr>
+            <tr><td>Bond turnover</td><td>—</td><td>TZS {session.bond_turnover_bn} bn</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>2. Top movers</h2>
+      <p>Gainers: {gainers.slice(0, 3).map((s) => `${s.ticker} ${fmtPct(s.change_pct)}`).join(", ")}. Losers: {losers.slice(0, 3).map((s) => `${s.ticker} ${fmtPct(s.change_pct)}`).join(", ")}.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ticker</th><th class="num">Close</th><th class="num">Change</th><th class="num">Volume</th></tr></thead>
+          <tbody>
+            {movers.map((s) => (
+              <tr>
+                <td>{s.ticker}</td>
+                <td class="num">{Number(s.close).toLocaleString("en-GB")}</td>
+                <td class={`num ${s.change_pct > 0 ? "up" : s.change_pct < 0 ? "down" : ""}`}>{fmtPct(s.change_pct)}</td>
+                <td class="num">{s.traded ? Number(s.volume).toLocaleString("en-GB") : "No trades"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <h2>3. In focus: {session.in_focus.title}</h2>
+      {session.in_focus.text.split("\n\n").filter(Boolean).slice(0, 3).map((para) => <p>{para}</p>)}
+      <h2>4. Bond market: {session.bonds.title}</h2>
+      {session.bonds.text.split("\n\n").filter(Boolean).slice(0, 2).map((para) => <p>{para}</p>)}
+      <h2>5. Considerations for a multi-year framework</h2>
+      <p>{session.framework}</p>
+    </article>
+  </div>
+</Base>
